@@ -1,0 +1,2 @@
+# Mazebot
+Maze solving bot
